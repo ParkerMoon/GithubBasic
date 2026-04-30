@@ -1,3 +1,9 @@
+<<<<<<< HEAD
 Spaghetti
 Turkey Stakes
 Orange Chicken
+=======
+Spiderman
+Grown Ups
+Men in Black
+>>>>>>> movies
